@@ -1,0 +1,86 @@
+# تاریخچه
+
+*History*
+
+نسخه ۴ راهنمای آزمایش در سال ۲۰۱۴ منتشر شد. این راهنما در سال ۲۰۰۳ با Dan Cuthbert به‌عنوان یکی از ویراستاران اولیه آغاز شد. در سال ۲۰۰۵ به Eoin Keary واگذار شد و به یک ویکی تبدیل شد. از سال ۲۰۱۳ Andrew Muller پروژه را با Matteo Meucci تا ۲۰۱۸/۲۰۱۹ رهبری کرد. انتشارهای نقطه‌ای پس از v4 و حرکت به سمت v5 توسط Rick Mitchell و Elie Saad رهبری می‌شود.
+
+- آوریل ۲۰۲۰: راهنمای آزمایش OWASP، نسخه 4.1
+- سپتامبر ۲۰۱۴: راهنمای آزمایش OWASP، نسخه 4.0
+- سپتامبر ۲۰۰۸: راهنمای آزمایش OWASP، نسخه 3.0
+- دسامبر ۲۰۰۶: راهنمای آزمایش OWASP، نسخه 2.0
+- ژوئیه ۲۰۰۴: چک‌لیست تست نفوذ برنامه وب OWASP، نسخه 1.1
+- دسامبر ۲۰۰۴: راهنمای آزمایش OWASP، نسخه 1.0
+
+## رهبران
+
+- Matteo Meucci: رهبر راهنمای آزمایش OWASP ‏2007-2020.
+- Andrew Muller: رهبر راهنمای آزمایش OWASP ‏2013-2019.
+- Eoin Keary: رهبر راهنمای آزمایش OWASP ‏2005-2007.
+- Daniel Cuthbert: رهبر راهنمای آزمایش OWASP ‏2003-2005.
+
+## نویسندگان نسخه ۴
+
+```html
+- Matteo Meucci          - Thomas Ryan       - Mike Hryekewicz  - Eduardo Castellano - Babu Arokiadas
+- Pavol Luptak           - Tim Bertels       - Simon Bennetts   - Simone Onofri      - Rob Barnes
+- Marco Morana           - Cecil Su          - Ray Schippers    - Harword Sheen      - Ben Walther
+- Giorgio Fedon          - Aung KhAnt        - Raul Siles       - Amro AlOlaqi       - Anant Shrivastava
+- Stefano Di Paola       - Norbert Szetei    - Jayanta Karmakar - Suhas Desai        - Colin Watson
+- Gianrico Ingrosso      - Michael Boman     - Brad Causey      - Ryan Dewhurst      - Luca Carettoni
+- Giuseppe Bonfà         - Wagner Elias      - Vicente Aguilera - Zaki Akhmad        - Eoin Keary
+- Andrew Muller          - Kevin Horvat      - Ismael Gonçalves - Davide Danelon     - Jeff Williams
+- Robert Winkel          - Tom Brennan       - David Fern       - Alexander Antukh   - Juan Manuel Bahamonde
+- Roberto Suggi Liverani - Tomas Zatko       - Tom Eston        - Thomas Kalamaris   - Thomas Skora
+- Tripurari Rai          - Juan Galiana Lara - Kevin Horvath    - Alexander Vavousis - Irene Abezgauz
+- Robert Smith           - Sumit Siddharth   - Rick Mitchell    - Christian Heinrich - Hugo Costa
+```
+
+## بازبینان نسخه ۴
+
+```html
+- Davide Danelon          - Andrea Rosignoli     - Irene Abezgauz
+- Lode Vanstechelman      - Sebastien Gioria     - Yiannis Pavlosoglou
+- Aditya Balapure
+```
+
+## نویسندگان نسخه ۳
+
+```html
+- Anurag Agarwwal        - Giorgio Fedon        - Gianrico Ingrosso         - Mark Roxberry
+- Ferruh Mavituna        - Antonio Parata       - Andrew Van der Stock      - Marco Mella
+- Daniele Bellucci       - Adam Goodman         - Roberto Suggi Liverani    - Cecil Su
+- Kevin Horvath          - Marco Morana         - Harish Skanda Sureddy     - Pavol Luptak
+- Matteo Meucci          - Stefano Di Paola     - Christian Heinrich        - Marco Morana
+```
+
+## بازبینان نسخه ۳
+
+```html
+- Marco Cova            - Matteo Meucci         - Rick Mitchell
+- Kevin Fuller          - Nam Nguyen
+```
+
+## نویسندگان نسخه ۲
+
+```html
+- Vicente Aguilera      - David Endler               - Matteo Meucci        - Anush Shetty
+- Mauro Bregolin        - Giorgio Fedon              - Marco Morana         - Larry Shields
+- Tom Brennan           - Javier Fernández-Sanguino  - Laura Nunez          - Dafydd Studdard
+- Gary Burns            - Andrew van der Stock       - Glyn Geoghegan       - Gunter Ollmann
+- Luca Carettoni        - Sebastien Deleersnyder     - Antonio Parata       - Ariel Waissbein
+- Dan Cornell           - Madhura Halasgikar         - Yiannis Pavlosoglou  - Jeff Williams
+- Mark Curphey          - Eoin Keary                 - Carlo Pelliccioni    - Tushar Vartak
+- Daniel Cuthbert       - David Litchfield           - Harinath Pudipeddi   - Tom Ryan
+- Stan Guzik            - Andrea Lombardini          - Alberto Revelli      - Claudio Merloni
+- Stephen DeVries       - Ralph M. Los               - Stefano Di Paola     - Mark Roxberry
+```
+
+## بازبینان نسخه ۲
+
+```html
+- Vicente Aguilera      - Mauro Bregolin          - Daniel Cuthbert       - Stefano Di Paola
+- Simona Forti          - Eoin Keary              - Katie McDowell        - Matteo Meucci
+- Antonio Parata        - Mark Roxberry           - Marco Belotti         - Marco Cova
+- Paul Davies           - Matteo G.P. Flora       - Darrell Groundy       - James Kist
+- Marco Mella           - Syed Mohamed A.         - Alberto Revelli       - Dave Wichers
+```

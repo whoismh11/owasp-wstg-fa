@@ -128,7 +128,7 @@ Attack: <script>prompt()</script>
 
 مثال بالا زمانی کار می‌کند که پاسخ در زمینه HTML بازتاب داده شود.
 
-در مرورگرهای قدیمی‌تر، حملات با استفاده از فناوری [XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest) انجام می‌شدند که وقتی سرور آنها را بازتاب می‌داد، هدرها (برای مثال کوکی‌ها، توکن‌های مجوزدهی و غیره) را نشت می‌داد و تدابیر امنیتی مانند ویژگی [HttpOnly](../06-Session_Management_Testing/02-Testing_for_Cookies_Attributes.md#httponly-attribute) را دور می‌زد. این حمله در مرورگرهای جدید فقط زمانی قابل انجام است که برنامه با فناوری‌هایی مشابه Flash یکپارچه‌شده باشد.
+در مرورگرهای قدیمی‌تر، حملات با استفاده از فناوری [XHR](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest) انجام می‌شدند که وقتی سرور آنها را بازتاب می‌داد، هدرها (برای مثال کوکی‌ها، توکن‌های مجوزدهی و غیره) را نشت می‌داد و تدابیر امنیتی مانند ویژگی [HttpOnly](../06-Session_Management_Testing/02-Testing_for_Cookies_Attributes.md#%D9%88%DB%8C%DA%98%DA%AF%DB%8C-httponly) را دور می‌زد. این حمله در مرورگرهای جدید فقط زمانی قابل انجام است که برنامه با فناوری‌هایی مشابه Flash یکپارچه‌شده باشد.
 
 ### آزمایش تکنیک‌های جایگزینی روش HTTP (Testing for HTTP Method Overriding)
 
