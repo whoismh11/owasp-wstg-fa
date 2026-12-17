@@ -53,8 +53,8 @@ $ ./dnsrecon.py -d victim.com
 [*] Performing General Enumeration of Domain: victim.com
 ...
 [-] DNSSEC is not configured for victim.com
-[*] A subdomain.victim.com 192.30.252.153
-[*] CNAME subdomain1.victim.com fictioussubdomain.victim.com
+[*]      A subdomain.victim.com 192.30.252.153
+[*]      CNAME subdomain1.victim.com fictioussubdomain.victim.com
 ...
 ```
 
@@ -81,12 +81,12 @@ OrgName: GitHub, Inc.
 بعد `subdomain.victim.com` را باز کنید یا یک درخواست HTTP GET بفرستید؛ اگر پاسخ «404 - File not found» برگشت، نشانه روشنی از آسیب‌پذیری است.
 
 ![GitHub 404 File Not Found response](images/subdomain_takeover_ex1.jpeg)\
-*شکل 1-4.2.10: پاسخ «404 - File not found» از GitHub*
+*شکل 4.2.10-1: پاسخ «404 - File not found» از GitHub*
 
 آزمایش‌کننده با GitHub Pages دامنه را به نام خود می‌کند:
 
 ![GitHub claim domain](images/subdomain_takeover_ex2.jpeg)\
-*شکل 2-4.2.10: تصاحب دامنه در GitHub*
+*شکل 4.2.10-2: تصاحب دامنه در GitHub*
 
 #### آزمایش تصاحب زیردامنه رکورد NS (Testing NS Record Subdomain Takeover)
 

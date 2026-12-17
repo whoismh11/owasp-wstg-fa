@@ -59,7 +59,7 @@
 
 ```html
 <!-- <A HREF="uploadfile.jsp">Upload a document to the server</A> -->
-<!-- Link removed while bugs in uploadfile.jsp are fixed -->
+<!-- Link removed while bugs in uploadfile.jsp are fixed          -->
 ```
 
 در JavaScript ممکن است پیوندهایی به صفحه‌ها باشد که فقط در شرایط خاص در رابط گرافیکی کاربر نمایش داده می‌شوند:
