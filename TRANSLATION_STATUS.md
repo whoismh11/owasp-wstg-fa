@@ -40,73 +40,73 @@
 
 | فایل | وضعیت |
 |---|---|
-| [0-Foreword\README.md](0-Foreword/README.md) | در دست ترجمه (فاز ۱) |
+| [0-Foreword\README.md](0-Foreword/README.md) | تکمیل‌شده |
 
 ### 1-Frontispiece
 
 | فایل | وضعیت |
 |---|---|
-| [1-Frontispiece\README.md](1-Frontispiece/README.md) | در دست ترجمه (فاز ۱) |
+| [1-Frontispiece\README.md](1-Frontispiece/README.md) | تکمیل‌شده |
 
 ### 2-Introduction
 
 | فایل | وضعیت |
 |---|---|
-| [2-Introduction\README.md](2-Introduction/README.md) | در دست ترجمه (فاز ۱) |
+| [2-Introduction\README.md](2-Introduction/README.md) | تکمیل‌شده |
 
 ### 3-The_OWASP_Testing_Framework
 
 | فایل | وضعیت |
 |---|---|
-| [3-The_OWASP_Testing_Framework\0-The_Web_Security_Testing_Framework.md](3-The_OWASP_Testing_Framework/0-The_Web_Security_Testing_Framework.md) | در دست ترجمه (فاز ۱) |
-| [3-The_OWASP_Testing_Framework\1-Penetration_Testing_Methodologies.md](3-The_OWASP_Testing_Framework/1-Penetration_Testing_Methodologies.md) | در دست ترجمه (فاز ۱) |
-| [3-The_OWASP_Testing_Framework\README.md](3-The_OWASP_Testing_Framework/README.md) | در دست ترجمه (فاز ۱) |
+| [3-The_OWASP_Testing_Framework\0-The_Web_Security_Testing_Framework.md](3-The_OWASP_Testing_Framework/0-The_Web_Security_Testing_Framework.md) | تکمیل‌شده |
+| [3-The_OWASP_Testing_Framework\1-Penetration_Testing_Methodologies.md](3-The_OWASP_Testing_Framework/1-Penetration_Testing_Methodologies.md) | تکمیل‌شده |
+| [3-The_OWASP_Testing_Framework\README.md](3-The_OWASP_Testing_Framework/README.md) | تکمیل‌شده |
 
 ### 4-Web_Application_Security_Testing
 
 | فایل | وضعیت |
 |---|---|
-| [4-Web_Application_Security_Testing\00-Introduction_and_Objectives\README.md](4-Web_Application_Security_Testing/00-Introduction_and_Objectives/README.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\01-Conduct_Search_Engine_Discovery_Reconnaissance_for_Information_Leakage.md](4-Web_Application_Security_Testing/01-Information_Gathering/01-Conduct_Search_Engine_Discovery_Reconnaissance_for_Information_Leakage.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\02-Fingerprint_Web_Server.md](4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\03-Review_Webserver_Metafiles_for_Information_Leakage.md](4-Web_Application_Security_Testing/01-Information_Gathering/03-Review_Webserver_Metafiles_for_Information_Leakage.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\04-Enumerate_Applications_on_Webserver.md](4-Web_Application_Security_Testing/01-Information_Gathering/04-Enumerate_Applications_on_Webserver.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\05-Review_Webpage_Content_for_Information_Leakage.md](4-Web_Application_Security_Testing/01-Information_Gathering/05-Review_Webpage_Content_for_Information_Leakage.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\06-Identify_Application_Entry_Points.md](4-Web_Application_Security_Testing/01-Information_Gathering/06-Identify_Application_Entry_Points.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\07-Map_Execution_Paths_Through_Application.md](4-Web_Application_Security_Testing/01-Information_Gathering/07-Map_Execution_Paths_Through_Application.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\08-Fingerprint_Web_Application_Framework.md](4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\09-Fingerprint_Web_Application.md](4-Web_Application_Security_Testing/01-Information_Gathering/09-Fingerprint_Web_Application.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\10-Map_Application_Architecture.md](4-Web_Application_Security_Testing/01-Information_Gathering/10-Map_Application_Architecture.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\01-Information_Gathering\README.md](4-Web_Application_Security_Testing/01-Information_Gathering/README.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\01-Test_Network_Infrastructure_Configuration.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/01-Test_Network_Infrastructure_Configuration.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\02-Test_Application_Platform_Configuration.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/02-Test_Application_Platform_Configuration.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\03-Test_File_Extensions_Handling_for_Sensitive_Information.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/03-Test_File_Extensions_Handling_for_Sensitive_Information.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\04-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/04-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\05-Enumerate_Infrastructure_and_Application_Admin_Interfaces.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/05-Enumerate_Infrastructure_and_Application_Admin_Interfaces.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\06-Test_HTTP_Methods.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/06-Test_HTTP_Methods.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\07-Test_HTTP_Strict_Transport_Security.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/07-Test_HTTP_Strict_Transport_Security.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\08-Test_RIA_Cross_Domain_Policy.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/08-Test_RIA_Cross_Domain_Policy.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\09-Test_File_Permission.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/09-Test_File_Permission.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\10-Test_for_Subdomain_Takeover.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/10-Test_for_Subdomain_Takeover.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\11-Test_Cloud_Storage.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/11-Test_Cloud_Storage.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\README.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/README.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\01-Test_Role_Definitions.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/01-Test_Role_Definitions.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\02-Test_User_Registration_Process.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/02-Test_User_Registration_Process.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\03-Test_Account_Provisioning_Process.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/03-Test_Account_Provisioning_Process.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\04-Testing_for_Account_Enumeration_and_Guessable_User_Account.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/04-Testing_for_Account_Enumeration_and_Guessable_User_Account.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\05-Testing_for_Weak_or_Unenforced_Username_Policy.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/05-Testing_for_Weak_or_Unenforced_Username_Policy.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\README.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/README.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\01-Testing_for_Credentials_Transported_over_an_Encrypted_Channel.md](4-Web_Application_Security_Testing/04-Authentication_Testing/01-Testing_for_Credentials_Transported_over_an_Encrypted_Channel.md) | تکمیل‌شده (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\02-Testing_for_Default_Credentials.md](4-Web_Application_Security_Testing/04-Authentication_Testing/02-Testing_for_Default_Credentials.md) | در دست ترجمه (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\03-Testing_for_Weak_Lock_Out_Mechanism.md](4-Web_Application_Security_Testing/04-Authentication_Testing/03-Testing_for_Weak_Lock_Out_Mechanism.md) | در دست ترجمه (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\04-Testing_for_Bypassing_Authentication_Schema.md](4-Web_Application_Security_Testing/04-Authentication_Testing/04-Testing_for_Bypassing_Authentication_Schema.md) | در دست ترجمه (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\05-Testing_for_Vulnerable_Remember_Password.md](4-Web_Application_Security_Testing/04-Authentication_Testing/05-Testing_for_Vulnerable_Remember_Password.md) | در دست ترجمه (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\06-Testing_for_Browser_Cache_Weaknesses.md](4-Web_Application_Security_Testing/04-Authentication_Testing/06-Testing_for_Browser_Cache_Weaknesses.md) | در دست ترجمه (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\07-Testing_for_Weak_Password_Policy.md](4-Web_Application_Security_Testing/04-Authentication_Testing/07-Testing_for_Weak_Password_Policy.md) | در دست ترجمه (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\08-Testing_for_Weak_Security_Question_Answer.md](4-Web_Application_Security_Testing/04-Authentication_Testing/08-Testing_for_Weak_Security_Question_Answer.md) | در دست ترجمه (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\09-Testing_for_Weak_Password_Change_or_Reset_Functionalities.md](4-Web_Application_Security_Testing/04-Authentication_Testing/09-Testing_for_Weak_Password_Change_or_Reset_Functionalities.md) | در دست ترجمه (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\10-Testing_for_Weaker_Authentication_in_Alternative_Channel.md](4-Web_Application_Security_Testing/04-Authentication_Testing/10-Testing_for_Weaker_Authentication_in_Alternative_Channel.md) | در دست ترجمه (فاز ۱) |
-| [4-Web_Application_Security_Testing\04-Authentication_Testing\README.md](4-Web_Application_Security_Testing/04-Authentication_Testing/README.md) | تکمیل‌شده (فاز ۱) |
+| [4-Web_Application_Security_Testing\00-Introduction_and_Objectives\README.md](4-Web_Application_Security_Testing/00-Introduction_and_Objectives/README.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\01-Conduct_Search_Engine_Discovery_Reconnaissance_for_Information_Leakage.md](4-Web_Application_Security_Testing/01-Information_Gathering/01-Conduct_Search_Engine_Discovery_Reconnaissance_for_Information_Leakage.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\02-Fingerprint_Web_Server.md](4-Web_Application_Security_Testing/01-Information_Gathering/02-Fingerprint_Web_Server.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\03-Review_Webserver_Metafiles_for_Information_Leakage.md](4-Web_Application_Security_Testing/01-Information_Gathering/03-Review_Webserver_Metafiles_for_Information_Leakage.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\04-Enumerate_Applications_on_Webserver.md](4-Web_Application_Security_Testing/01-Information_Gathering/04-Enumerate_Applications_on_Webserver.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\05-Review_Webpage_Content_for_Information_Leakage.md](4-Web_Application_Security_Testing/01-Information_Gathering/05-Review_Webpage_Content_for_Information_Leakage.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\06-Identify_Application_Entry_Points.md](4-Web_Application_Security_Testing/01-Information_Gathering/06-Identify_Application_Entry_Points.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\07-Map_Execution_Paths_Through_Application.md](4-Web_Application_Security_Testing/01-Information_Gathering/07-Map_Execution_Paths_Through_Application.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\08-Fingerprint_Web_Application_Framework.md](4-Web_Application_Security_Testing/01-Information_Gathering/08-Fingerprint_Web_Application_Framework.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\09-Fingerprint_Web_Application.md](4-Web_Application_Security_Testing/01-Information_Gathering/09-Fingerprint_Web_Application.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\10-Map_Application_Architecture.md](4-Web_Application_Security_Testing/01-Information_Gathering/10-Map_Application_Architecture.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\01-Information_Gathering\README.md](4-Web_Application_Security_Testing/01-Information_Gathering/README.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\01-Test_Network_Infrastructure_Configuration.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/01-Test_Network_Infrastructure_Configuration.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\02-Test_Application_Platform_Configuration.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/02-Test_Application_Platform_Configuration.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\03-Test_File_Extensions_Handling_for_Sensitive_Information.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/03-Test_File_Extensions_Handling_for_Sensitive_Information.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\04-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/04-Review_Old_Backup_and_Unreferenced_Files_for_Sensitive_Information.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\05-Enumerate_Infrastructure_and_Application_Admin_Interfaces.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/05-Enumerate_Infrastructure_and_Application_Admin_Interfaces.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\06-Test_HTTP_Methods.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/06-Test_HTTP_Methods.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\07-Test_HTTP_Strict_Transport_Security.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/07-Test_HTTP_Strict_Transport_Security.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\08-Test_RIA_Cross_Domain_Policy.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/08-Test_RIA_Cross_Domain_Policy.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\09-Test_File_Permission.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/09-Test_File_Permission.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\10-Test_for_Subdomain_Takeover.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/10-Test_for_Subdomain_Takeover.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\11-Test_Cloud_Storage.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/11-Test_Cloud_Storage.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\02-Configuration_and_Deployment_Management_Testing\README.md](4-Web_Application_Security_Testing/02-Configuration_and_Deployment_Management_Testing/README.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\01-Test_Role_Definitions.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/01-Test_Role_Definitions.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\02-Test_User_Registration_Process.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/02-Test_User_Registration_Process.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\03-Test_Account_Provisioning_Process.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/03-Test_Account_Provisioning_Process.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\04-Testing_for_Account_Enumeration_and_Guessable_User_Account.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/04-Testing_for_Account_Enumeration_and_Guessable_User_Account.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\05-Testing_for_Weak_or_Unenforced_Username_Policy.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/05-Testing_for_Weak_or_Unenforced_Username_Policy.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\03-Identity_Management_Testing\README.md](4-Web_Application_Security_Testing/03-Identity_Management_Testing/README.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\01-Testing_for_Credentials_Transported_over_an_Encrypted_Channel.md](4-Web_Application_Security_Testing/04-Authentication_Testing/01-Testing_for_Credentials_Transported_over_an_Encrypted_Channel.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\02-Testing_for_Default_Credentials.md](4-Web_Application_Security_Testing/04-Authentication_Testing/02-Testing_for_Default_Credentials.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\03-Testing_for_Weak_Lock_Out_Mechanism.md](4-Web_Application_Security_Testing/04-Authentication_Testing/03-Testing_for_Weak_Lock_Out_Mechanism.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\04-Testing_for_Bypassing_Authentication_Schema.md](4-Web_Application_Security_Testing/04-Authentication_Testing/04-Testing_for_Bypassing_Authentication_Schema.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\05-Testing_for_Vulnerable_Remember_Password.md](4-Web_Application_Security_Testing/04-Authentication_Testing/05-Testing_for_Vulnerable_Remember_Password.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\06-Testing_for_Browser_Cache_Weaknesses.md](4-Web_Application_Security_Testing/04-Authentication_Testing/06-Testing_for_Browser_Cache_Weaknesses.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\07-Testing_for_Weak_Password_Policy.md](4-Web_Application_Security_Testing/04-Authentication_Testing/07-Testing_for_Weak_Password_Policy.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\08-Testing_for_Weak_Security_Question_Answer.md](4-Web_Application_Security_Testing/04-Authentication_Testing/08-Testing_for_Weak_Security_Question_Answer.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\09-Testing_for_Weak_Password_Change_or_Reset_Functionalities.md](4-Web_Application_Security_Testing/04-Authentication_Testing/09-Testing_for_Weak_Password_Change_or_Reset_Functionalities.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\10-Testing_for_Weaker_Authentication_in_Alternative_Channel.md](4-Web_Application_Security_Testing/04-Authentication_Testing/10-Testing_for_Weaker_Authentication_in_Alternative_Channel.md) | تکمیل‌شده |
+| [4-Web_Application_Security_Testing\04-Authentication_Testing\README.md](4-Web_Application_Security_Testing/04-Authentication_Testing/README.md) | تکمیل‌شده |
 | [4-Web_Application_Security_Testing\05-Authorization_Testing\01-Testing_Directory_Traversal_File_Include.md](4-Web_Application_Security_Testing/05-Authorization_Testing/01-Testing_Directory_Traversal_File_Include.md) | آغاز نشده (فاز 2) |
 | [4-Web_Application_Security_Testing\05-Authorization_Testing\02-Testing_for_Bypassing_Authorization_Schema.md](4-Web_Application_Security_Testing/05-Authorization_Testing/02-Testing_for_Bypassing_Authorization_Schema.md) | آغاز نشده (فاز 2) |
 | [4-Web_Application_Security_Testing\05-Authorization_Testing\03-Testing_for_Privilege_Escalation.md](4-Web_Application_Security_Testing/05-Authorization_Testing/03-Testing_for_Privilege_Escalation.md) | آغاز نشده (فاز 2) |
@@ -188,7 +188,7 @@
 | [4-Web_Application_Security_Testing\11-Client-side_Testing\README.md](4-Web_Application_Security_Testing/11-Client-side_Testing/README.md) | آغاز نشده (فاز 3) |
 | [4-Web_Application_Security_Testing\12-API_Testing\01-Testing_GraphQL.md](4-Web_Application_Security_Testing/12-API_Testing/01-Testing_GraphQL.md) | آغاز نشده (فاز 3) |
 | [4-Web_Application_Security_Testing\12-API_Testing\README.md](4-Web_Application_Security_Testing/12-API_Testing/README.md) | آغاز نشده (فاز 3) |
-| [4-Web_Application_Security_Testing\README.md](4-Web_Application_Security_Testing/README.md) | تکمیل‌شده (فاز ۱) |
+| [4-Web_Application_Security_Testing\README.md](4-Web_Application_Security_Testing/README.md) | تکمیل‌شده |
 
 ### 5-Reporting
 
