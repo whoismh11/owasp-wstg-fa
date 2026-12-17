@@ -25,5 +25,3 @@
 4.10 [Business Logic Testing (آزمایش منطق کسب‌وکار)](10-Business_Logic_Testing/README.md)
 
 4.11 [Client-side Testing (آزمایش سمت کاربر)](11-Client-side_Testing/README.md)
-
-4.12 [API Testing (آزمایش API)](12-API_Testing/README.md)

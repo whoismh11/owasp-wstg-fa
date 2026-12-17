@@ -92,7 +92,7 @@
 ```javascript
 const myS3Credentials = {
   accessKeyId: config('AWSS3AccessKeyID'),
-  secretAccessKey: config('AWSS3SecretAccessKey'),
+  secretAcccessKey: config('AWSS3SecretAccessKey'),
 };
 ```
 
