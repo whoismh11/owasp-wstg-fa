@@ -2,14 +2,14 @@
 
 *History*
 
-نسخه ۴ راهنمای آزمایش در سال ۲۰۱۴ منتشر شد. این راهنما در سال ۲۰۰۳ با Dan Cuthbert به‌عنوان یکی از ویراستاران اولیه آغاز شد. در سال ۲۰۰۵ به Eoin Keary واگذار شد و به یک ویکی تبدیل شد. از سال ۲۰۱۳ Andrew Muller پروژه را با Matteo Meucci تا ۲۰۱۸/۲۰۱۹ رهبری کرد. انتشارهای نقطه‌ای پس از v4 و حرکت به سمت v5 توسط Rick Mitchell و Elie Saad رهبری می‌شود.
+نسخه 4 راهنمای آزمایش در سال 2014 منتشر شد. این راهنما در سال 2003 با Dan Cuthbert به‌عنوان یکی از ویراستاران اولیه آغاز شد. در سال 2005 به Eoin Keary واگذار شد و به یک ویکی تبدیل شد. از سال 2013 Andrew Muller پروژه را با Matteo Meucci تا 2018/2019 رهبری کرد. انتشارهای نقطه‌ای پس از v4 و حرکت به سمت v5 توسط Rick Mitchell و Elie Saad رهبری می‌شود.
 
-- آوریل ۲۰۲۰: راهنمای آزمایش OWASP، نسخه 4.1
-- سپتامبر ۲۰۱۴: راهنمای آزمایش OWASP، نسخه 4.0
-- سپتامبر ۲۰۰۸: راهنمای آزمایش OWASP، نسخه 3.0
-- دسامبر ۲۰۰۶: راهنمای آزمایش OWASP، نسخه 2.0
-- ژوئیه ۲۰۰۴: چک‌لیست تست نفوذ برنامه وب OWASP، نسخه 1.1
-- دسامبر ۲۰۰۴: راهنمای آزمایش OWASP، نسخه 1.0
+- آوریل 2020: راهنمای آزمایش OWASP، نسخه 4.1
+- سپتامبر 2014: راهنمای آزمایش OWASP، نسخه 4.0
+- سپتامبر 2008: راهنمای آزمایش OWASP، نسخه 3.0
+- دسامبر 2006: راهنمای آزمایش OWASP، نسخه 2.0
+- ژوئیه 2004: چک‌لیست تست نفوذ برنامه وب OWASP، نسخه 1.1
+- دسامبر 2004: راهنمای آزمایش OWASP، نسخه 1.0
 
 ## رهبران
 
@@ -18,7 +18,7 @@
 - Eoin Keary: رهبر راهنمای آزمایش OWASP ‏2005-2007.
 - Daniel Cuthbert: رهبر راهنمای آزمایش OWASP ‏2003-2005.
 
-## نویسندگان نسخه ۴
+## نویسندگان نسخه 4
 
 ```html
 - Matteo Meucci          - Thomas Ryan       - Mike Hryekewicz  - Eduardo Castellano - Babu Arokiadas
@@ -35,7 +35,7 @@
 - Robert Smith           - Sumit Siddharth   - Rick Mitchell    - Christian Heinrich - Hugo Costa
 ```
 
-## بازبینان نسخه ۴
+## بازبینان نسخه 4
 
 ```html
 - Davide Danelon          - Andrea Rosignoli     - Irene Abezgauz
@@ -43,7 +43,7 @@
 - Aditya Balapure
 ```
 
-## نویسندگان نسخه ۳
+## نویسندگان نسخه 3
 
 ```html
 - Anurag Agarwwal        - Giorgio Fedon        - Gianrico Ingrosso         - Mark Roxberry
@@ -53,14 +53,14 @@
 - Matteo Meucci          - Stefano Di Paola     - Christian Heinrich        - Marco Morana
 ```
 
-## بازبینان نسخه ۳
+## بازبینان نسخه 3
 
 ```html
 - Marco Cova            - Matteo Meucci         - Rick Mitchell
 - Kevin Fuller          - Nam Nguyen
 ```
 
-## نویسندگان نسخه ۲
+## نویسندگان نسخه 2
 
 ```html
 - Vicente Aguilera      - David Endler               - Matteo Meucci        - Anush Shetty
@@ -75,7 +75,7 @@
 - Stephen DeVries       - Ralph M. Los               - Stefano Di Paola     - Mark Roxberry
 ```
 
-## بازبینان نسخه ۲
+## بازبینان نسخه 2
 
 ```html
 - Vicente Aguilera      - Mauro Bregolin          - Daniel Cuthbert       - Stefano Di Paola
