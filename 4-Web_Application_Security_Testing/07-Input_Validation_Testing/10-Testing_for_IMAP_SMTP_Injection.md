@@ -160,7 +160,7 @@ Server responded: Error in IMAP command received by server.
 
 یادتان باشد برای اجرای فرمان IMAP/SMTP، فرمان قبلی باید با دنباله CRLF (`%0d%0a`) پایان یافته باشد.
 
-فرض کنید در مرحله [شناسایی پارامترهای آسیب‌پذیر](#%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DB%8C%DB%8C-%D9%BE%D8%A7%D8%B1%D8%A7%D9%85%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A8%D9%BE%D8%B0%DB%8C%D8%B1)، مهاجم متوجه شود پارامتر `message_id` در درخواست زیر آسیب‌پذیر است:
+فرض کنید در مرحله [شناسایی پارامترهای آسیب‌پذیر](#%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DB%8C%DB%8C-%D9%BE%D8%A7%D8%B1%D8%A7%D9%85%D8%AA%D8%B1%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A8%E2%80%8C%D9%BE%D8%B0%DB%8C%D8%B1)، مهاجم متوجه شود پارامتر `message_id` در درخواست زیر آسیب‌پذیر است:
 
 `http://<webmail>/read_email.php?message_id=4791`
 
