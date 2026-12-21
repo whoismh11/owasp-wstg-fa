@@ -23,9 +23,9 @@
 - خواندن داده‌های غیرمجاز را آزمایش کنید
 - آپلود یک فایل دلخواه جدید را آزمایش کنید
 
-برای آزمایش می‌توانید از `curl` و دستورهای زیر استفاده کنید تا ببینید کار غیرمجاز شدنی است یا نه.
+برای آزمایش می‌توانید از `curl` و دستورهای زیر استفاده کنید تا ببینید آیا انجام عمل غیرمجاز ممکن است یا نه.
 
-برای آزمایش توانایی خواندن یک شی:
+برای آزمایش توانایی خواندن یک شیء:
 
 ```bash
 curl -X GET https://<cloud-storage-service>/<object>
@@ -79,7 +79,7 @@ https://bucket-name.s3.amazonaws.com
 https://s3.amazonaws.com/bucket-name
 ```
 
-#### <div dir="rtl" align="right">URL سطل را شناسایی کنید (Identify Bucket URL)</div>
+#### URL سطل را شناسایی کنید (Identify Bucket URL)
 
 در آزمایش جعبه‌سیاه، URLهای S3 را می‌توانید در پیام‌های HTTP پیدا کنید. در مثال زیر، URL یک سطل داخل تگ `img` در یک پاسخ HTTP آمده است.
 
@@ -127,7 +127,7 @@ upload failed: ./test2.txt to s3://bucket-name/test2.txt An error occurred (Acce
 
 ##### برداشتن (حذف کردن) (Remove)
 
-دستور زیر برای حذف یک شی است:
+دستور زیر برای حذف یک شیء است:
 
 ```bash
 aws s3 rm s3://bucket-name/object-to-remove

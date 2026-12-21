@@ -205,13 +205,13 @@ Cookie: language=en; welcomebanner_status=dismiss; cookieconsent_status=dismiss;
 Upgrade-Insecure-Requests: 1
 ```
 
-- درخواست GET توکن نشست `JSESSIONID` را — از مرورگر به سرور — در نشانی `http://www.example.org/` در معرض خطر قرار داد.
+- درخواست GET، توکن نشست `JSESSIONID` را (از مرورگر به سرور) در نشانی `http://www.example.org/` در معرض افشا قرار داد.
 
 ## اصلاح
 
 برای کل سایت از HTTPS استفاده کنید، [HSTS](https://tools.ietf.org/html/rfc6797) را پیاده‌سازی کنید و هر درخواست HTTP را به HTTPS تغییر مسیر دهید. وقتی همه قابلیت‌های سایت با HTTPS کار کنند، این مزایا را به دست می‌آورید:
 
-- مهاجم نمی‌تواند تعامل‌ها با وب‌سرور را تغییر دهد؛ از جمله نمی‌تواند از طریق [روتر به خطر افتاده](https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/over-200-000-mikrotik-routers-compromised-in-cryptojacking-campaign) بدافزار JavaScript قرار دهد.
+- مهاجم نمی‌تواند تعامل‌ها با وب‌سرور را تغییر دهد؛ از جمله نمی‌تواند از طریق [روتر به خطر افتاده](https://www.trendmicro.com/vinfo/us/security/news/cybercrime-and-digital-threats/over-200-000-mikrotik-routers-compromised-in-cryptojacking-campaign) بدافزار JavaScript جای دهد.
 - به‌دلیل هشدار ناامن بودن سایت، مشتریان را از دست نمی‌دهید. مرورگرهای جدید [سایت‌های HTTP را ناامن نشان می‌دهند](https://www.blog.google/products/chrome/milestone-chrome-security-marking-http-not-secure/).
 - استفاده از HTTPS نوشتن بعضی برنامه‌ها را آسان‌تر می‌کند. برای مثال، APIهای Android برای اتصال به هر چیزی از طریق HTTP به [override](https://developer.android.com/training/articles/security-config#CleartextTrafficPermitted) نیاز دارند.
 

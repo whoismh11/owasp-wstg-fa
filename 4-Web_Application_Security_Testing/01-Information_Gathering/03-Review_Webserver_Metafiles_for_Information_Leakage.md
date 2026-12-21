@@ -71,13 +71,13 @@ Allow: /search/howsearchworks
 
 ### متاتگ‌ها (META Tags)
 
-تگ‌های `<META>` در بخش `HEAD` هر سند HTML قرار دارند و اگر نقطه شروع ربات/عنکبوت/خزنده از سندی غیر از webroot، یعنی از یک [پیوند عمیق (deep link)](https://en.wikipedia.org/wiki/Deep_linking)، آغاز نشود، باید در سراسر یک سایت یکدست باشند. دستورهای ربات را می‌توانید با یک [متاتگ META](https://www.robotstxt.org/meta.html) خاص هم مشخص کنید.
+تگ‌های `<META>` در بخش `HEAD` هر سند HTML قرار دارند و باید در سراسر یک سایت یکدست باشند؛ زیرا ممکن است ربات/عنکبوت/خزنده کار خود را به‌جای webroot از یک [پیوند عمیق (deep link)](https://en.wikipedia.org/wiki/Deep_linking) آغاز کند. دستورهای ربات را می‌توانید با یک [متاتگ META](https://www.robotstxt.org/meta.html) خاص هم مشخص کنید.
 
 #### متاتگ ربات‌ها (Robots META Tag)
 
 اگر ورودی `<META NAME="ROBOTS" ...>` وجود نداشته باشد، پروتکل حذف ربات‌ها (Robots Exclusion Protocol) به‌طور پیش‌فرض `INDEX,FOLLOW` را اعمال می‌کند. دو ورودی معتبر دیگر هم که همین پروتکل تعریف کرده، با پیشوند `NO...` می‌آیند: `NOINDEX` و `NOFOLLOW`.
 
-بر اساس دستور(های) `Disallow` فهرست‌شده در فایل `robots.txt` در webroot، در هر صفحه وب با یک عبارت منظم دنبال `<META NAME="ROBOTS"` می‌گردیم و نتیجه را با فایل `robots.txt` در webroot مقایسه می‌کنیم.
+بر اساس دستور(های) `Disallow` فهرست‌شده در فایل `robots.txt` در webroot، در هر صفحه وب با یک عبارت منظم دنبال `<META NAME="ROBOTS"` بگردید و نتیجه را با فایل `robots.txt` در webroot مقایسه کنید.
 
 #### تگ‌های متفرقه اطلاعاتی متا (Miscellaneous META Information Tags)
 
@@ -114,7 +114,7 @@ Allow: /search/howsearchworks
 
 گزیده زیر از نقشه سایت اصلی گوگل است که در 5 مه 2020 گرفته شده است.
 
-```xml
+```bash
 $ wget --no-verbose https://www.google.com/sitemap.xml && head -n8 sitemap.xml
 2020-05-05 12:23:30 URL:https://www.google.com/sitemap.xml [2049] -> "sitemap.xml" [1]
 
@@ -172,7 +172,7 @@ Policy: https://www.linkedin.com/help/linkedin/answer/62924
 
 ### TXT انسان‌ها (Humans TXT)
 
-`humans.txt` ابتکاری است برای معرفی افرادی که پشت یک وب‌سایت هستند. این فایل متنی اطلاعاتی درباره افرادی دارد که در ساخت وب‌سایت نقش داشته‌اند. برای اطلاعات بیشتر به [humanstxt](http://humanstxt.org/) مراجعه کنید. این فایل اغلب، هرچند نه همیشه، اطلاعاتی درباره مسیرها یا سایت‌های شغلی دارد.
+`humans.txt` ابتکاری برای معرفی دست‌اندرکاران یک وب‌سایت است. این فایل متنی اطلاعاتی درباره افرادی دارد که در ساخت وب‌سایت نقش داشته‌اند. برای اطلاعات بیشتر به [humanstxt](http://humanstxt.org/) مراجعه کنید. این فایل اغلب، هرچند نه همیشه، اطلاعاتی درباره مسیرها یا سایت‌های شغلی دارد.
 
 مثال زیر در 5 مه 2020 از Google گرفته شده است:
 

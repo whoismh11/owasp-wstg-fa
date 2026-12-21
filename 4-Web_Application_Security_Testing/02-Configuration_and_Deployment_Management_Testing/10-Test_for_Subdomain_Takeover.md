@@ -23,7 +23,7 @@
 
 ### دامنه منقضی‌شده (Expired Domain)
 
-1. قربانی (victim.com) مالک دامنه دیگری (victimotherdomain.com) هم هست و با یک رکورد CNAME به نام www، آن دامنه را به دامنه دیگر ارجاع می‌دهد (`www.victim.com` --> `victimotherdomain.com`).
+1. قربانی (victim.com) مالک دامنه دیگری (victimotherdomain.com) هم هست و با یک رکورد CNAME به نام www، آن را به دامنه دیگر ارجاع می‌دهد (`www.victim.com` --> `victimotherdomain.com`).
 2. بعد از مدتی، victimotherdomain.com منقضی می‌شود و هر کسی می‌تواند آن را ثبت کند. چون رکورد CNAME از ناحیه DNS دامنه victim.com حذف نشده است، هر کسی که `victimotherdomain.com` را ثبت کند، تا وقتی رکورد DNS وجود دارد کنترل کاملی روی `www.victim.com` خواهد داشت.
 
 ## اهداف آزمایش
@@ -69,7 +69,7 @@ $ dig CNAME fictioussubdomain.victim.com
 ;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
 ```
 
-پاسخ DNS زیر یعنی باید بیشتر بررسی کنید: `NXDOMAIN`.
+پاسخ DNS زیر نشان می‌دهد باید موضوع را بیشتر بررسی کنید: `NXDOMAIN`.
 
 برای آزمایش رکورد `A`، در پایگاه داده whois جست‌وجو کنید تا ببینید ارائه‌دهنده سرویس GitHub است:
 
@@ -80,12 +80,12 @@ OrgName: GitHub, Inc.
 
 بعد `subdomain.victim.com` را باز کنید یا یک درخواست HTTP GET بفرستید؛ اگر پاسخ «404 - File not found» برگشت، نشانه روشنی از آسیب‌پذیری است.
 
-![GitHub 404 File Not Found response](images/subdomain_takeover_ex1.jpeg)\
+![پاسخ «404 - File not found» از GitHub](images/subdomain_takeover_ex1.jpeg)\
 *شکل 4.2.10-1: پاسخ «404 - File not found» از GitHub*
 
 آزمایش‌کننده با GitHub Pages دامنه را به نام خود می‌کند:
 
-![GitHub claim domain](images/subdomain_takeover_ex2.jpeg)\
+![تصاحب دامنه در GitHub](images/subdomain_takeover_ex2.jpeg)\
 *شکل 4.2.10-2: تصاحب دامنه در GitHub*
 
 #### آزمایش تصاحب زیردامنه رکورد NS (Testing NS Record Subdomain Takeover)
@@ -98,9 +98,9 @@ ns1.victim.com
 nameserver.expireddomain.com
 ```
 
-در این مثال ساختگی، با جست‌وجو نزد ثبت‌کننده دامنه بررسی کنید `expireddomain.com` فعال است یا نه. اگر دامنه برای خرید آزاد باشد، زیردامنه آسیب‌پذیر است.
+در این مثال ساختگی، با استعلام از ثبت‌کننده دامنه بررسی کنید آیا `expireddomain.com` فعال است یا نه. اگر دامنه برای خرید آزاد باشد، زیردامنه آسیب‌پذیر است.
 
-پاسخ‌های DNS زیر یعنی باید بیشتر بررسی کنید: `SERVFAIL` یا `REFUSED`.
+پاسخ‌های DNS زیر نشان می‌دهند باید موضوع را بیشتر بررسی کنید: `SERVFAIL` یا `REFUSED`.
 
 ### آزمایش جعبه‌خاکستری (Gray-Box Testing)
 

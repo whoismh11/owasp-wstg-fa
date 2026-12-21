@@ -6,7 +6,7 @@
 
 4.10.1 [آزمایش اعتبارسنجی داده در منطق کسب‌وکار](01-Test_Business_Logic_Data_Validation.md)
 
-4.10.2 [آزمایش قابلیت جعل درخواست‌ها](02-Test_Ability_to_Forge_Requests.md)
+4.10.2 [آزمایش توانایی جعل درخواست‌ها](02-Test_Ability_to_Forge_Requests.md)
 
 4.10.3 [آزمایش بررسی‌های یکپارچگی](03-Test_Integrity_Checks.md)
 

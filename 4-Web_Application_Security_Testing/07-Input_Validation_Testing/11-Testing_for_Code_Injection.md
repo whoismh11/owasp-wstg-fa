@@ -10,7 +10,7 @@
 
 این بخش توضیح می‌دهد آزمایش‌کننده چطور می‌تواند بررسی کند آیا می‌شود کدی را به‌عنوان ورودی در یک صفحه وب وارد کرد و کاری کرد که وب‌سرور آن را اجرا کند یا نه.
 
-در آزمایش [تزریق کد](https://owasp.org/www-community/attacks/Code_Injection)، آزمایش‌کننده ورودی‌ای می‌فرستد که وب‌سرور آن را به‌عنوان کد پویا یا فایل گنجانده‌شده پردازش می‌کند. این آزمون‌ها می‌توانند موتورهای اسکریپت‌نویسی مختلف سمت سرور، مثل ASP یا PHP، را هدف بگیرند. برای محافظت در برابر این حملات باید اعتبارسنجی ورودی مناسب و شیوه‌های کدگذاری امن به کار گرفته شود.
+در آزمایش [تزریق کد](https://owasp.org/www-community/attacks/Code_Injection)، آزمایش‌کننده ورودی‌ای می‌فرستد که وب‌سرور آن را به‌عنوان کد پویا یا فایل گنجانده‌شده پردازش می‌کند. این آزمون‌ها می‌توانند موتورهای اسکریپت‌نویسی مختلف سمت سرور، مثل ASP یا PHP، را هدف بگیرند. برای محافظت در برابر این حملات باید اعتبارسنجی ورودی مناسب و شیوه‌های کدنویسی امن به کار گرفته شود.
 
 ## اهداف آزمایش
 
@@ -37,18 +37,18 @@
 
 ```asp
 <%
-If not isEmpty(Request( "Data" ) ) Then
-Dim fso, f
-'User input Data is written to a file named data.txt
-Set fso = CreateObject("Scripting.FileSystemObject")
-Set f = fso.OpenTextFile(Server.MapPath( "data.txt" ), 8, True)
-f.Write Request("Data") & vbCrLf
+If not isEmpty(Request( "Data" ) ) Then
+Dim fso, f
+'User input Data is written to a file named data.txt
+Set fso = CreateObject("Scripting.FileSystemObject")
+Set f = fso.OpenTextFile(Server.MapPath( "data.txt" ), 8, True)
+f.Write Request("Data") & vbCrLf
 f.close
-Set f = nothing
-Set fso = Nothing
+Set f = nothing
+Set fso = Nothing
 
-'Data.txt is executed
-Server.Execute( "data.txt" )
+'Data.txt is executed
+Server.Execute( "data.txt" )
 
 Else
 %>
@@ -58,7 +58,7 @@ Else
 
 </form>
 <%
-End If
+End If
 %>)))
 ```
 

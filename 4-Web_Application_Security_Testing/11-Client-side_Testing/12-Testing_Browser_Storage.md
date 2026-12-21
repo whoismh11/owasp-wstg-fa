@@ -69,13 +69,13 @@ for (let i = 0; i < sessionStorage.length; i++) {
 
 ### IndexedDB
 
-IndexedDB یک پایگاه دادهٔ تراکنشی و شیءگرا است که برای داده‌های ساخت‌یافته در نظر گرفته شده است. یک پایگاه دادهٔ IndexedDB می‌تواند چند فروشگاه شیء داشته باشد و هر فروشگاه شیء می‌تواند چند شیء داشته باشد.
+IndexedDB یک پایگاه دادهٔ تراکنشی و شیءگرا است که برای داده‌های ساخت‌یافته در نظر گرفته شده است. یک پایگاه دادهٔ IndexedDB می‌تواند چند مخزن شیء (object store) داشته باشد و هر مخزن شیء می‌تواند شامل چند شیء باشد.
 
-بر خلاف Local Storage و Session Storage، IndexedDB می‌تواند چیزی بیش از رشته‌ها را ذخیره کند. هر شیئی که توسط [الگوریتم کلون ساخت‌یافته](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Structured_clone_algorithm) پشتیبانی می‌شود، می‌تواند در IndexedDB ذخیره شود.
+بر خلاف Local Storage و Session Storage، IndexedDB می‌تواند انواع داده‌ای فراتر از رشته‌ها را ذخیره کند. هر شیئی که توسط [الگوریتم کلون ساخت‌یافته](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Structured_clone_algorithm) پشتیبانی شود، در IndexedDB قابل ذخیره‌سازی است.
 
-مثالی از یک شیء پیچیدهٔ جاوااسکریپتی که می‌تواند در IndexedDB ذخیره شود اما در Local/Session Storage نمی‌شود، [CryptoKeys](https://developer.mozilla.org/en-US/docs/Web/API/CryptoKey) هستند.
+نمونه‌ای از یک شیء پیچیدهٔ جاوااسکریپتی که در IndexedDB ذخیره می‌شود اما در Local/Session Storage نه، [CryptoKeys](https://developer.mozilla.org/en-US/docs/Web/API/CryptoKey) است.
 
-توصیهٔ W3C دربارهٔ [Web Crypto API](https://www.w3.org/TR/WebCryptoAPI/) [توصیه می‌کند](https://www.w3.org/TR/WebCryptoAPI/#concepts-key-storage) که CryptoKeysهایی که نیاز دارند در مرورگر ماندگار شوند، در IndexedDB ذخیره شوند. هنگام آزمایش یک صفحهٔ وب، به‌دنبال هر CryptoKeys در IndexedDB بگردید و بررسی کنید آیا روی `extractable: true` تنظیم شده‌اند، در حالی که باید روی `extractable: false` تنظیم می‌شدند (یعنی مطمئن شوید مادهٔ کلید خصوصی زیربنایی هرگز هنگام عملیات رمزنگاری در معرض قرار نمی‌گیرد.)
+W3C در مشخصات [Web Crypto API](https://www.w3.org/TR/WebCryptoAPI/) [توصیه می‌کند](https://www.w3.org/TR/WebCryptoAPI/#concepts-key-storage) کلیدهای CryptoKey که باید در مرورگر ماندگار شوند، در IndexedDB ذخیره گردند. هنگام آزمایش یک صفحهٔ وب، وجود CryptoKeyها را در IndexedDB بررسی کنید تا مطمئن شوید ویژگی آن‌ها روی `extractable: true` تنظیم نشده باشد در حالی که باید `extractable: false` باشد (یعنی محتوای کلید خصوصی اصلی هرگز در جریان عملیات رمزنگاری در معرض قرار نگیرد).
 
 #### چاپ همهٔ محتوای IndexedDB
 
@@ -134,7 +134,7 @@ window.MY_STATE = {
 };
 ```
 
-هر داده‌ای که روی شیء `window` وصل شود وقتی صفحه تازه‌سازی یا بسته می‌شود از دست می‌رود.
+هر داده‌ای که روی شیء `window` ذخیره شود با تازه‌سازی یا بستن صفحه از بین می‌رود.
 
 #### فهرست همهٔ ورودی‌های شیء Window
 

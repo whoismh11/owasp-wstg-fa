@@ -2,9 +2,9 @@
 
 *4.7 Input Validation Testing*
 
-4.7.1 [آزمایش اسکریپت‌نویسی بین‌سایتی بازتاب‌یافته](01-Testing_for_Reflected_Cross_Site_Scripting.md)
+4.7.1 [آزمایش اسکریپت‌نویسی بین‌سایتی بازتابی (XSS)](01-Testing_for_Reflected_Cross_Site_Scripting.md)
 
-4.7.2 [آزمایش اسکریپت‌نویسی بین‌سایتی ذخیره‌شده](02-Testing_for_Stored_Cross_Site_Scripting.md)
+4.7.2 [آزمایش اسکریپت‌نویسی بین‌سایتی ذخیره‌شده (XSS)](02-Testing_for_Stored_Cross_Site_Scripting.md)
 
 4.7.3 [آزمایش دست‌کاری فعل HTTP](03-Testing_for_HTTP_Verb_Tampering.md)
 
@@ -12,21 +12,21 @@
 
 4.7.5 [آزمایش تزریق SQL](05-Testing_for_SQL_Injection.md)
 
-- 4.7.5.1 [آزمایش اوراکل](05.1-Testing_for_Oracle.md)
+- 4.7.5.1 [آزمایش تزریق SQL در Oracle](05.1-Testing_for_Oracle.md)
 
-- 4.7.5.2 [آزمایش MySQL](05.2-Testing_for_MySQL.md)
+- 4.7.5.2 [آزمایش تزریق SQL در MySQL](05.2-Testing_for_MySQL.md)
 
-- 4.7.5.3 [آزمایش SQL Server](05.3-Testing_for_SQL_Server.md)
+- 4.7.5.3 [آزمایش تزریق SQL در SQL Server](05.3-Testing_for_SQL_Server.md)
 
-- 4.7.5.4 [آزمایش PostgreSQL](05.4-Testing_PostgreSQL.md)
+- 4.7.5.4 [آزمایش تزریق SQL در PostgreSQL](05.4-Testing_PostgreSQL.md)
 
-- 4.7.5.5 [آزمایش MS Access](05.5-Testing_for_MS_Access.md)
+- 4.7.5.5 [آزمایش تزریق SQL در MS Access](05.5-Testing_for_MS_Access.md)
 
 - 4.7.5.6 [آزمایش تزریق NoSQL](05.6-Testing_for_NoSQL_Injection.md)
 
 - 4.7.5.7 [آزمایش تزریق ORM](05.7-Testing_for_ORM_Injection.md)
 
-- 4.7.5.8 [آزمایش سمت کاربر](05.8-Testing_for_Client-side.md)
+- 4.7.5.8 [آزمایش تزریق SQL سمت کاربر](05.8-Testing_for_Client-side.md)
 
 4.7.6 [آزمایش تزریق LDAP](06-Testing_for_LDAP_Injection.md)
 
